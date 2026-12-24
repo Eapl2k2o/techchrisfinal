@@ -1,0 +1,463 @@
+Booking ID,Cancelled,Reason
+SE-10011,Yes,Found cheaper price
+SE-10015,Yes,Weather
+SE-10027,Yes,Change of plans
+SE-10032,Yes,Change of plans
+SE-10039,Yes,Weather
+SE-10052,Yes,Weather
+SE-10059,Yes,Weather
+SE-10061,Yes,Found cheaper price
+SE-10066,Yes,Weather
+SE-10068,Yes,Weather
+SE-10090,Yes,Found cheaper price
+SE-10094,Yes,Payment issue
+SE-10099,Yes,Payment issue
+SE-10107,Yes,Found cheaper price
+SE-10110,Yes,Weather
+SE-10121,Yes,Found cheaper price
+SE-10135,Yes,Weather
+SE-10151,Yes,Change of plans
+SE-10160,Yes,Found cheaper price
+SE-10181,Yes,Payment issue
+SE-10193,Yes,Found cheaper price
+SE-10196,Yes,Payment issue
+SE-10204,Yes,Change of plans
+SE-10223,Yes,Change of plans
+SE-10225,Yes,Weather
+SE-10236,Yes,Payment issue
+SE-10244,Yes,Payment issue
+SE-10245,Yes,Found cheaper price
+SE-10251,Yes,Change of plans
+SE-10254,Yes,Weather
+SE-10262,Yes,Found cheaper price
+SE-10294,Yes,Change of plans
+SE-10305,Yes,Payment issue
+SE-10321,Yes,Found cheaper price
+SE-10323,Yes,Change of plans
+SE-10330,Yes,Change of plans
+SE-10332,Yes,Found cheaper price
+SE-10347,Yes,Payment issue
+SE-10354,Yes,Found cheaper price
+SE-10356,Yes,Payment issue
+SE-10372,Yes,Payment issue
+SE-10380,Yes,Found cheaper price
+SE-10413,Yes,Weather
+SE-10430,Yes,Found cheaper price
+SE-10432,Yes,Payment issue
+SE-10441,Yes,Weather
+SE-10445,Yes,Change of plans
+SE-10446,Yes,Change of plans
+SE-10452,Yes,Found cheaper price
+SE-10453,Yes,Payment issue
+SE-10456,Yes,Weather
+SE-10475,Yes,Found cheaper price
+SE-10486,Yes,Weather
+SE-10490,Yes,Weather
+SE-10497,Yes,Payment issue
+SE-10505,Yes,Change of plans
+SE-10508,Yes,Weather
+SE-10512,Yes,Payment issue
+SE-10517,Yes,Change of plans
+SE-10523,Yes,Weather
+SE-10527,Yes,Found cheaper price
+SE-10529,Yes,Change of plans
+SE-10535,Yes,Weather
+SE-10538,Yes,Payment issue
+SE-10546,Yes,Weather
+SE-10549,Yes,Weather
+SE-10550,Yes,Change of plans
+SE-10556,Yes,Payment issue
+SE-10565,Yes,Found cheaper price
+SE-10566,Yes,Found cheaper price
+SE-10585,Yes,Change of plans
+SE-10586,Yes,Payment issue
+SE-10587,Yes,Weather
+SE-10593,Yes,Change of plans
+SE-10608,Yes,Found cheaper price
+SE-10610,Yes,Payment issue
+SE-10626,Yes,Weather
+SE-10627,Yes,Found cheaper price
+SE-10631,Yes,Found cheaper price
+SE-10641,Yes,Change of plans
+SE-10655,Yes,Found cheaper price
+SE-10658,Yes,Found cheaper price
+SE-10663,Yes,Change of plans
+SE-10670,Yes,Found cheaper price
+SE-10691,Yes,Change of plans
+SE-10704,Yes,Found cheaper price
+SE-10706,Yes,Weather
+SE-10713,Yes,Found cheaper price
+SE-10717,Yes,Payment issue
+SE-10721,Yes,Change of plans
+SE-10722,Yes,Payment issue
+SE-10724,Yes,Change of plans
+SE-10730,Yes,Found cheaper price
+SE-10736,Yes,Found cheaper price
+SE-10746,Yes,Weather
+SE-10753,Yes,Weather
+SE-10757,Yes,Change of plans
+SE-10758,Yes,Weather
+SE-10773,Yes,Found cheaper price
+SE-10789,Yes,Weather
+SE-10804,Yes,Weather
+SE-10818,Yes,Change of plans
+SE-10819,Yes,Payment issue
+SE-10825,Yes,Payment issue
+SE-10833,Yes,Payment issue
+SE-10835,Yes,Weather
+SE-10852,Yes,Change of plans
+SE-10853,Yes,Change of plans
+SE-10869,Yes,Weather
+SE-10870,Yes,Found cheaper price
+SE-10872,Yes,Found cheaper price
+SE-10886,Yes,Weather
+SE-10887,Yes,Weather
+SE-10892,Yes,Weather
+SE-10895,Yes,Payment issue
+SE-10896,Yes,Change of plans
+SE-10898,Yes,Weather
+SE-10903,Yes,Weather
+SE-10906,Yes,Change of plans
+SE-10908,Yes,Weather
+SE-10949,Yes,Payment issue
+SE-10959,Yes,Weather
+SE-10967,Yes,Found cheaper price
+SE-10974,Yes,Payment issue
+SE-10996,Yes,Payment issue
+SE-10997,Yes,Weather
+SE-11000,Yes,Change of plans
+SE-11008,Yes,Change of plans
+SE-11012,Yes,Weather
+SE-11015,Yes,Weather
+SE-11017,Yes,Weather
+SE-11027,Yes,Found cheaper price
+SE-11030,Yes,Found cheaper price
+SE-11033,Yes,Payment issue
+SE-11042,Yes,Found cheaper price
+SE-11045,Yes,Weather
+SE-11047,Yes,Change of plans
+SE-11049,Yes,Payment issue
+SE-11071,Yes,Found cheaper price
+SE-11104,Yes,Weather
+SE-11109,Yes,Found cheaper price
+SE-11116,Yes,Change of plans
+SE-11121,Yes,Change of plans
+SE-11129,Yes,Weather
+SE-11141,Yes,Payment issue
+SE-11165,Yes,Payment issue
+SE-11168,Yes,Payment issue
+SE-11177,Yes,Payment issue
+SE-11184,Yes,Payment issue
+SE-11190,Yes,Found cheaper price
+SE-11192,Yes,Found cheaper price
+SE-11200,Yes,Found cheaper price
+SE-11201,Yes,Change of plans
+SE-11209,Yes,Change of plans
+SE-11220,Yes,Payment issue
+SE-11232,Yes,Payment issue
+SE-11251,Yes,Change of plans
+SE-11252,Yes,Found cheaper price
+SE-11253,Yes,Found cheaper price
+SE-11257,Yes,Weather
+SE-11264,Yes,Found cheaper price
+SE-11274,Yes,Change of plans
+SE-11280,Yes,Found cheaper price
+SE-11291,Yes,Change of plans
+SE-11296,Yes,Payment issue
+SE-11304,Yes,Payment issue
+SE-11312,Yes,Payment issue
+SE-11314,Yes,Change of plans
+SE-11317,Yes,Weather
+SE-11318,Yes,Found cheaper price
+SE-11323,Yes,Weather
+SE-11324,Yes,Weather
+SE-11325,Yes,Weather
+SE-11333,Yes,Weather
+SE-11354,Yes,Found cheaper price
+SE-11376,Yes,Change of plans
+SE-11388,Yes,Payment issue
+SE-11407,Yes,Found cheaper price
+SE-11414,Yes,Found cheaper price
+SE-11423,Yes,Weather
+SE-11427,Yes,Weather
+SE-11428,Yes,Payment issue
+SE-11442,Yes,Found cheaper price
+SE-11468,Yes,Weather
+SE-11473,Yes,Found cheaper price
+SE-11477,Yes,Change of plans
+SE-11484,Yes,Change of plans
+SE-11485,Yes,Weather
+SE-11491,Yes,Payment issue
+SE-11500,Yes,Change of plans
+SE-11504,Yes,Found cheaper price
+SE-11505,Yes,Found cheaper price
+SE-11507,Yes,Change of plans
+SE-11510,Yes,Payment issue
+SE-11524,Yes,Found cheaper price
+SE-11528,Yes,Change of plans
+SE-11535,Yes,Payment issue
+SE-11542,Yes,Weather
+SE-11556,Yes,Found cheaper price
+SE-11565,Yes,Weather
+SE-11585,Yes,Payment issue
+SE-11595,Yes,Found cheaper price
+SE-11596,Yes,Payment issue
+SE-11597,Yes,Found cheaper price
+SE-11606,Yes,Payment issue
+SE-11615,Yes,Weather
+SE-11621,Yes,Weather
+SE-11623,Yes,Weather
+SE-11630,Yes,Weather
+SE-11636,Yes,Payment issue
+SE-11638,Yes,Weather
+SE-11650,Yes,Weather
+SE-11652,Yes,Change of plans
+SE-11665,Yes,Change of plans
+SE-11672,Yes,Payment issue
+SE-11673,Yes,Change of plans
+SE-11674,Yes,Weather
+SE-11692,Yes,Payment issue
+SE-11702,Yes,Change of plans
+SE-11707,Yes,Weather
+SE-11710,Yes,Payment issue
+SE-11718,Yes,Payment issue
+SE-11725,Yes,Change of plans
+SE-11728,Yes,Weather
+SE-11734,Yes,Found cheaper price
+SE-11735,Yes,Found cheaper price
+SE-11743,Yes,Weather
+SE-11745,Yes,Found cheaper price
+SE-11753,Yes,Found cheaper price
+SE-11760,Yes,Weather
+SE-11763,Yes,Weather
+SE-11764,Yes,Weather
+SE-11781,Yes,Found cheaper price
+SE-11785,Yes,Payment issue
+SE-11787,Yes,Found cheaper price
+SE-11788,Yes,Weather
+SE-11792,Yes,Weather
+SE-11813,Yes,Payment issue
+SE-11817,Yes,Payment issue
+SE-11835,Yes,Found cheaper price
+SE-11837,Yes,Change of plans
+SE-11850,Yes,Weather
+SE-11860,Yes,Found cheaper price
+SE-11874,Yes,Weather
+SE-11880,Yes,Weather
+SE-11892,Yes,Payment issue
+SE-11897,Yes,Change of plans
+SE-11899,Yes,Found cheaper price
+SE-11904,Yes,Payment issue
+SE-11908,Yes,Payment issue
+SE-11911,Yes,Weather
+SE-11915,Yes,Payment issue
+SE-11919,Yes,Found cheaper price
+SE-11921,Yes,Weather
+SE-11928,Yes,Weather
+SE-11932,Yes,Weather
+SE-11950,Yes,Weather
+SE-11952,Yes,Payment issue
+SE-11957,Yes,Change of plans
+SE-11961,Yes,Found cheaper price
+SE-11981,Yes,Found cheaper price
+SE-11989,Yes,Weather
+SE-11991,Yes,Payment issue
+SE-12012,Yes,Payment issue
+SE-12021,Yes,Change of plans
+SE-12028,Yes,Change of plans
+SE-12030,Yes,Found cheaper price
+SE-12045,Yes,Weather
+SE-12050,Yes,Payment issue
+SE-12071,Yes,Found cheaper price
+SE-12073,Yes,Found cheaper price
+SE-12081,Yes,Change of plans
+SE-12092,Yes,Payment issue
+SE-12098,Yes,Payment issue
+SE-12099,Yes,Found cheaper price
+SE-12101,Yes,Found cheaper price
+SE-12126,Yes,Weather
+SE-12139,Yes,Found cheaper price
+SE-12140,Yes,Weather
+SE-12142,Yes,Payment issue
+SE-12164,Yes,Found cheaper price
+SE-12172,Yes,Weather
+SE-12182,Yes,Weather
+SE-12192,Yes,Payment issue
+SE-12199,Yes,Change of plans
+SE-12210,Yes,Weather
+SE-12225,Yes,Found cheaper price
+SE-12228,Yes,Weather
+SE-12229,Yes,Change of plans
+SE-12241,Yes,Change of plans
+SE-12245,Yes,Found cheaper price
+SE-12250,Yes,Payment issue
+SE-12262,Yes,Change of plans
+SE-12267,Yes,Payment issue
+SE-12268,Yes,Payment issue
+SE-12270,Yes,Payment issue
+SE-12274,Yes,Weather
+SE-12308,Yes,Payment issue
+SE-12314,Yes,Weather
+SE-12316,Yes,Found cheaper price
+SE-12340,Yes,Weather
+SE-12342,Yes,Change of plans
+SE-12347,Yes,Payment issue
+SE-12349,Yes,Payment issue
+SE-12358,Yes,Payment issue
+SE-12359,Yes,Weather
+SE-12360,Yes,Payment issue
+SE-12364,Yes,Found cheaper price
+SE-12367,Yes,Change of plans
+SE-12375,Yes,Weather
+SE-12377,Yes,Found cheaper price
+SE-12379,Yes,Weather
+SE-12386,Yes,Change of plans
+SE-12393,Yes,Weather
+SE-12395,Yes,Found cheaper price
+SE-12418,Yes,Found cheaper price
+SE-12428,Yes,Payment issue
+SE-12430,Yes,Found cheaper price
+SE-12440,Yes,Change of plans
+SE-12452,Yes,Weather
+SE-12459,Yes,Found cheaper price
+SE-12461,Yes,Change of plans
+SE-12479,Yes,Found cheaper price
+SE-12488,Yes,Weather
+SE-12495,Yes,Found cheaper price
+SE-12503,Yes,Found cheaper price
+SE-12505,Yes,Payment issue
+SE-12506,Yes,Change of plans
+SE-12510,Yes,Found cheaper price
+SE-12515,Yes,Weather
+SE-12524,Yes,Weather
+SE-12530,Yes,Payment issue
+SE-12535,Yes,Found cheaper price
+SE-12557,Yes,Weather
+SE-12565,Yes,Found cheaper price
+SE-12575,Yes,Payment issue
+SE-12592,Yes,Found cheaper price
+SE-12594,Yes,Found cheaper price
+SE-12611,Yes,Payment issue
+SE-12621,Yes,Weather
+SE-12623,Yes,Payment issue
+SE-12625,Yes,Payment issue
+SE-12641,Yes,Found cheaper price
+SE-12654,Yes,Weather
+SE-12681,Yes,Weather
+SE-12686,Yes,Weather
+SE-12717,Yes,Change of plans
+SE-12729,Yes,Change of plans
+SE-12732,Yes,Weather
+SE-12736,Yes,Payment issue
+SE-12738,Yes,Change of plans
+SE-12742,Yes,Change of plans
+SE-12747,Yes,Found cheaper price
+SE-12767,Yes,Weather
+SE-12771,Yes,Payment issue
+SE-12799,Yes,Weather
+SE-12807,Yes,Change of plans
+SE-12814,Yes,Found cheaper price
+SE-12823,Yes,Change of plans
+SE-12826,Yes,Change of plans
+SE-12838,Yes,Payment issue
+SE-12846,Yes,Change of plans
+SE-12851,Yes,Weather
+SE-12858,Yes,Found cheaper price
+SE-12877,Yes,Payment issue
+SE-12883,Yes,Payment issue
+SE-12887,Yes,Found cheaper price
+SE-12888,Yes,Payment issue
+SE-12891,Yes,Found cheaper price
+SE-12894,Yes,Change of plans
+SE-12897,Yes,Change of plans
+SE-12899,Yes,Weather
+SE-12900,Yes,Change of plans
+SE-12906,Yes,Weather
+SE-12913,Yes,Found cheaper price
+SE-12914,Yes,Found cheaper price
+SE-12951,Yes,Weather
+SE-12952,Yes,Payment issue
+SE-12969,Yes,Change of plans
+SE-12970,Yes,Found cheaper price
+SE-12973,Yes,Found cheaper price
+SE-12983,Yes,Payment issue
+SE-12998,Yes,Found cheaper price
+SE-13007,Yes,Payment issue
+SE-13009,Yes,Weather
+SE-13010,Yes,Payment issue
+SE-13019,Yes,Weather
+SE-13038,Yes,Change of plans
+SE-13040,Yes,Payment issue
+SE-13041,Yes,Change of plans
+SE-13043,Yes,Found cheaper price
+SE-13053,Yes,Change of plans
+SE-13056,Yes,Payment issue
+SE-13059,Yes,Weather
+SE-13081,Yes,Found cheaper price
+SE-13090,Yes,Change of plans
+SE-13092,Yes,Weather
+SE-13103,Yes,Found cheaper price
+SE-13104,Yes,Change of plans
+SE-13119,Yes,Weather
+SE-13126,Yes,Payment issue
+SE-13128,Yes,Payment issue
+SE-13143,Yes,Change of plans
+SE-13148,Yes,Payment issue
+SE-13155,Yes,Payment issue
+SE-13162,Yes,Found cheaper price
+SE-13172,Yes,Change of plans
+SE-13183,Yes,Change of plans
+SE-13184,Yes,Payment issue
+SE-13186,Yes,Change of plans
+SE-13192,Yes,Change of plans
+SE-13198,Yes,Weather
+SE-13200,Yes,Change of plans
+SE-13202,Yes,Weather
+SE-13218,Yes,Change of plans
+SE-13219,Yes,Found cheaper price
+SE-13230,Yes,Payment issue
+SE-13232,Yes,Weather
+SE-13233,Yes,Change of plans
+SE-13243,Yes,Found cheaper price
+SE-13247,Yes,Weather
+SE-13250,Yes,Payment issue
+SE-13260,Yes,Weather
+SE-13278,Yes,Payment issue
+SE-13288,Yes,Found cheaper price
+SE-13302,Yes,Weather
+SE-13308,Yes,Payment issue
+SE-13310,Yes,Found cheaper price
+SE-13312,Yes,Weather
+SE-13334,Yes,Payment issue
+SE-13341,Yes,Payment issue
+SE-13345,Yes,Found cheaper price
+SE-13353,Yes,Found cheaper price
+SE-13361,Yes,Found cheaper price
+SE-13369,Yes,Found cheaper price
+SE-13381,Yes,Found cheaper price
+SE-13382,Yes,Weather
+SE-13397,Yes,Weather
+SE-13398,Yes,Weather
+SE-13399,Yes,Found cheaper price
+SE-13406,Yes,Weather
+SE-13407,Yes,Weather
+SE-13431,Yes,Found cheaper price
+SE-13462,Yes,Change of plans
+SE-13464,Yes,Change of plans
+SE-13465,Yes,Change of plans
+SE-13476,Yes,Found cheaper price
+SE-13480,Yes,Change of plans
+SE-13495,Yes,Found cheaper price
+SE-13497,Yes,Change of plans
+SE-13502,Yes,Change of plans
+SE-13503,Yes,Payment issue
+SE-13510,Yes,Payment issue
+SE-13514,Yes,Payment issue
+SE-13534,Yes,Found cheaper price
+SE-13542,Yes,Change of plans
+SE-13560,Yes,Found cheaper price
+SE-13569,Yes,Found cheaper price
+SE-13570,Yes,Weather
+SE-13575,Yes,Weather
+SE-13593,Yes,Payment issue
+SE-13600,Yes,Found cheaper price
